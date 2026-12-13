@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    font-family:
+      -apple-system,
+      BlinkMacSystemFont,
+      'SF Pro Display',
+      'SF Pro Text',
+      'Helvetica Neue',
+      Arial,
+      sans-serif;
+    background-color: #f5f5f7;
+    color: #1d1d1f;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #f5f5f7;
+    color: #1d1d1f;
+  }
+
+  ::selection {
+    background-color: rgba(0, 113, 227, 0.16);
+    color: #1d1d1f;
+  }
+}
+
+.apple-card {
+  background-color: #ffffff;
+  border-radius: 22px;
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  box-shadow:
+    0 2px 10px rgba(0, 0, 0, 0.025),
+    0 12px 32px rgba(0, 0, 0, 0.04);
+}
+
+.apple-input {
+  width: 100%;
+  border-radius: 12px;
+  border: 1px solid #d2d2d7;
+  background-color: #ffffff;
+  color: #1d1d1f;
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    background-color 0.18s ease;
+}
+
+.apple-input::placeholder {
+  color: #86868b;
+}
+
+.apple-input:hover:not(:disabled):not([readonly]) {
+  border-color: #b8b8be;
+}
+
+.apple-input:focus {
+  outline: none;
+  border-color: #0071e3;
+  box-shadow: 0 0 0 4px rgba(0, 113, 227, 0.15);
+}
+
+.apple-input-error {
+  border-color: #d70015;
+  background-color: #fffafa;
+}
+
+.apple-input-error:hover:not(:disabled):not([readonly]) {
+  border-color: #d70015;
+}
+
+.apple-input-error:focus {
+  border-color: #d70015;
+  box-shadow: 0 0 0 4px rgba(215, 0, 21, 0.14);
+}
